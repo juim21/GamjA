@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#E7D8C3"/>
+    </linearGradient>
+    <linearGradient id="woodTop" x1="170" y1="130" x2="470" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9804A"/>
+      <stop offset="100%" stop-color="#8C582B"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg2)"/>
+  <circle cx="150" cy="120" r="105" fill="#E3CEB4" opacity="0.45"/>
+  <ellipse cx="320" cy="400" rx="170" ry="20" fill="#6B421D" opacity="0.16"/>
+  <!-- Table Legs -->
+  <path d="M210 280L188 395H206L230 280H210Z" fill="#7D4C23"/>
+  <path d="M430 280L452 395H434L410 280H430Z" fill="#7D4C23"/>
+  <path d="M250 285L242 378H256L266 285H250Z" fill="#683E1B"/>
+  <path d="M390 285L398 378H384L374 285H390Z" fill="#683E1B"/>
+  <!-- Main Cabinet Body -->
+  <rect x="180" y="160" width="280" height="128" rx="14" fill="url(#woodTop)" stroke="#6F431F" stroke-width="3"/>
+  <!-- Top overhang -->
+  <rect x="168" y="148" width="304" height="22" rx="8" fill="#C99259" stroke="#7A4C24" stroke-width="3"/>
+  <!-- Drawer & Open Shelf -->
+  <rect x="196" y="182" width="248" height="44" rx="6" fill="#A66E38" stroke="#784A21" stroke-width="2"/>
+  <circle cx="320" cy="204" r="7" fill="#EBD4B4" stroke="#6E421C" stroke-width="2"/>
+  <rect x="196" y="236" width="248" height="36" rx="6" fill="#5D3718" opacity="0.42"/>
+  <!-- Ceramic mug on table -->
+  <rect x="225" y="108" width="36" height="40" rx="8" fill="#FAF6F0" stroke="#D1C2AF" stroke-width="3"/>
+  <path d="M261 118C272 118 272 136 261 136" stroke="#D1C2AF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Small plant -->
+  <rect x="370" y="114" width="44" height="34" rx="6" fill="#D58A56" stroke="#9B5A2E" stroke-width="2.5"/>
+  <path d="M392 114C392 92 375 82 365 88C374 102 382 110 392 114Z" fill="#5B8C5A"/>
+  <path d="M392 114C392 88 410 78 422 86C412 100 404 110 392 114Z" fill="#467546"/>
+  <path d="M392 114C392 84 392 72 392 68C400 78 400 98 392 114Z" fill="#6FA36E"/>
+</svg>

@@ -1,0 +1,280 @@
+/* ==========================================================================
+   GamjA Auth Modal (Login & Sign Up)
+   Consistent warm potato brown + bright yellow point accent styling
+   ========================================================================== */
+
+.auth-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background-color: rgba(42, 29, 18, 0.56);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-base), visibility var(--transition-base);
+}
+
+.auth-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.auth-modal-backdrop[hidden] {
+  display: none;
+}
+
+.auth-modal {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-6);
+  transform: translateY(16px) scale(0.97);
+  opacity: 0;
+  transition: transform var(--transition-base), opacity var(--transition-base);
+}
+
+.auth-modal-backdrop.is-open .auth-modal {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* Header */
+.auth-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.auth-modal__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.auth-modal__logo {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.auth-modal__title {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.auth-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.auth-modal__close:hover {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.auth-modal__close:focus-visible {
+  outline: 2px solid var(--color-accent-active);
+  outline-offset: 2px;
+}
+
+.auth-modal__close-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+/* Contextual Notice (e.g. opened from Write button while logged out) */
+.auth-modal__notice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-4);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-md);
+  color: var(--color-accent-text);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+/* Mode Tabs (로그인 / 회원가입) */
+.auth-modal__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-1);
+  padding: 4px;
+  margin-bottom: var(--space-5);
+  background-color: var(--color-surface-subtle);
+  border-radius: var(--radius-md);
+}
+
+.auth-modal__tab {
+  height: 40px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.auth-modal__tab:hover {
+  color: var(--color-text);
+}
+
+.auth-modal__tab.is-active {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 700;
+  box-shadow: var(--shadow-xs);
+}
+
+.auth-modal__tab:focus-visible {
+  outline: 2px solid var(--color-accent-active);
+  outline-offset: 2px;
+}
+
+/* Form */
+.auth-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.auth-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-modal__label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.auth-modal__required {
+  color: var(--color-primary);
+  margin-left: 2px;
+}
+
+.auth-modal__hint {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.auth-modal__field.is-invalid .input-field {
+  border-color: var(--color-danger);
+  background-color: #FFFCFB;
+}
+
+.auth-modal__error {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-danger);
+}
+
+.auth-modal__error:empty {
+  display: none;
+}
+
+.auth-modal__alert {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.auth-modal__alert--error {
+  background-color: var(--color-danger-soft);
+  color: var(--color-danger);
+  border: 1px solid #F3C4BA;
+}
+
+.auth-modal__alert--info {
+  background-color: var(--status-sale-bg);
+  color: var(--status-sale-text);
+  border: 1px solid var(--status-sale-border);
+}
+
+.auth-modal__submit {
+  width: 100%;
+  margin-top: var(--space-1);
+}
+
+.auth-modal__submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-modal__footer {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.auth-modal__switch-btn {
+  margin-left: 6px;
+  color: var(--color-primary-hover);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-modal__switch-btn:hover {
+  color: var(--color-text);
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .auth-modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .auth-modal {
+    max-width: 100%;
+    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+    padding: var(--space-5) var(--space-4)
+      calc(var(--space-6) + env(safe-area-inset-bottom, 0px));
+    transform: translateY(28px);
+  }
+
+  .auth-modal-backdrop.is-open .auth-modal {
+    transform: translateY(0);
+  }
+}

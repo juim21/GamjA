@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F4ECE1"/>
+  <circle cx="320" cy="215" r="72" fill="#E6D5BF"/>
+  <path d="M275 215C275 178 302 162 330 165C358 168 376 192 371 224C366 254 342 274 312 272C284 270 275 244 275 215Z" fill="#B87E43"/>
+  <circle cx="305" cy="218" r="5" fill="#3B2512"/>
+  <circle cx="335" cy="220" r="5" fill="#3B2512"/>
+  <path d="M312 234C317 240 324 240 329 234" stroke="#3B2512" stroke-width="4" stroke-linecap="round"/>
+  <text x="320" y="330" text-anchor="middle" fill="#8C6E54" font-family="sans-serif" font-size="22" font-weight="600">GamjA 상품 이미지</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9F3EA"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </linearGradient>
+    <linearGradient id="body4" x1="150" y1="130" x2="490" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EDE4D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg4)"/>
+  <circle cx="135" cy="355" r="105" fill="#DFC8AC" opacity="0.35"/>
+  <ellipse cx="320" cy="384" rx="185" ry="20" fill="#7D4C20" opacity="0.14"/>
+  <!-- Toaster Feet -->
+  <rect x="186" y="346" width="28" height="26" rx="6" fill="#5A4B3E"/>
+  <rect x="426" y="346" width="28" height="26" rx="6" fill="#5A4B3E"/>
+  <!-- Toaster Body -->
+  <rect x="152" y="136" width="336" height="222" rx="22" fill="url(#body4)" stroke="#CBBCA9" stroke-width="4"/>
+  <!-- Window Door -->
+  <rect x="184" y="168" width="272" height="128" rx="12" fill="#3D3229" stroke="#B7A58F" stroke-width="3"/>
+  <rect x="200" y="184" width="240" height="94" rx="8" fill="#524337"/>
+  <!-- Warm toast glow inside -->
+  <rect x="242" y="218" width="68" height="44" rx="10" fill="#D59A5B"/>
+  <rect x="330" y="218" width="68" height="44" rx="10" fill="#C98845"/>
+  <!-- Door Handle -->
+  <rect x="234" y="156" width="172" height="10" rx="5" fill="#A66E38"/>
+  <!-- Control Dials -->
+  <circle cx="222" cy="326" r="16" fill="#FAF6F0" stroke="#B9A894" stroke-width="3"/>
+  <line x1="222" y1="326" x2="222" y2="314" stroke="#8C5929" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="282" cy="326" r="16" fill="#FAF6F0" stroke="#B9A894" stroke-width="3"/>
+  <line x1="282" y1="326" x2="291" y2="318" stroke="#8C5929" stroke-width="3" stroke-linecap="round"/>
+  <!-- Steam Cup accent -->
+  <rect x="410" y="315" width="44" height="22" rx="11" fill="#A66E38" opacity="0.2"/>
+  <circle cx="432" cy="326" r="5" fill="#A66E38"/>
+</svg>

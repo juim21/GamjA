@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7EFE4"/>
+      <stop offset="100%" stop-color="#E5D3BC"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE394" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#F5BA54" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F5BA54" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg6)"/>
+  <circle cx="320" cy="245" r="150" fill="url(#glow6)"/>
+  <ellipse cx="320" cy="396" rx="135" ry="18" fill="#6E4520" opacity="0.16"/>
+  <!-- Lantern Handle -->
+  <path d="M262 150C262 96 378 96 378 150" stroke="#6E4520" stroke-width="6" stroke-linecap="round"/>
+  <!-- Lantern Top Cap -->
+  <path d="M242 162C242 142 276 130 320 130C364 130 398 142 398 162H242Z" fill="#8C5929" stroke="#5C3718" stroke-width="3"/>
+  <rect x="234" y="160" width="172" height="16" rx="8" fill="#A66E38" stroke="#5C3718" stroke-width="3"/>
+  <!-- Glass Globe -->
+  <rect x="262" y="176" width="116" height="148" rx="20" fill="#FFF7DF" stroke="#8C5929" stroke-width="4" opacity="0.92"/>
+  <!-- Filament -->
+  <path d="M304 294V242C304 222 336 222 336 242V294" stroke="#E08B23" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="320" cy="236" r="16" fill="#FFD166" opacity="0.8"/>
+  <!-- Guard bars -->
+  <line x1="252" y1="176" x2="252" y2="324" stroke="#6E4520" stroke-width="4"/>
+  <line x1="388" y1="176" x2="388" y2="324" stroke="#6E4520" stroke-width="4"/>
+  <!-- Lantern Base -->
+  <rect x="242" y="324" width="156" height="58" rx="14" fill="#8C5929" stroke="#5C3718" stroke-width="3"/>
+  <circle cx="320" cy="353" r="12" fill="#E8D2B5" stroke="#5C3718" stroke-width="2.5"/>
+  <circle cx="320" cy="353" r="4" fill="#8C5929"/>
+</svg>
